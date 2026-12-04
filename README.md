@@ -22,12 +22,12 @@ License Plate Detection is a computer vision technique used to identify the lice
 In this experiment, OpenCV and the Haar Cascade Classifier are used to detect the license plate. The input image is converted into grayscale, and the classifier identifies the possible license plate region.
 
 ## Steps :
-1.Open Jupyter Notebook using Anaconda.
-2.Import the required Python libraries.
-3.Load the Haar Cascade Classifier.
-4.Read the car image (car.png).
-5.Display the original car image.
-6.Convert the image into grayscale.
+1.Open Jupyter Notebook using Anaconda.<br>
+2.Import the required Python libraries.<br>
+3.Load the Haar Cascade Classifier.<br>
+4.Read the car image (car.png).<br>
+5.Display the original car image.<br>
+6.Convert the image into grayscale.<br>
 7.Apply histogram equalization to improve image contrast.
 8.Detect the license plate using the Haar Cascade Classifier.
 9.Draw a bounding box around the detected license plate.
