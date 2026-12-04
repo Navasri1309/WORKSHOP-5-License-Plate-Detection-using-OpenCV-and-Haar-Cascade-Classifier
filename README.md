@@ -52,7 +52,7 @@ cascade_path = cv2.data.haarcascades + "haarcascade_russian_plate_number.xml"
 plate_cascade = cv2.CascadeClassifier(cascade_path)
 
 # Step 2: Read the car image
-image = cv2.imread("car.png")
+image = cv2.imread("car.jpeg")
 
 if image is None:
     raise FileNotFoundError("car.png not found. Check the image location.")
