@@ -28,11 +28,11 @@ In this experiment, OpenCV and the Haar Cascade Classifier are used to detect th
 4.Read the car image (car.png).<br>
 5.Display the original car image.<br>
 6.Convert the image into grayscale.<br>
-7.Apply histogram equalization to improve image contrast.
-8.Detect the license plate using the Haar Cascade Classifier.
-9.Draw a bounding box around the detected license plate.
-10.Crop and save the detected license plate region.
-11.Display the final detection output.
+7.Apply histogram equalization to improve image contrast.<br>
+8.Detect the license plate using the Haar Cascade Classifier.<br>
+9.Draw a bounding box around the detected license plate.<br>
+10.Crop and save the detected license plate region.<br>
+11.Display the final detection output.<br>
 
 ## Algorithm :
 Car Image (car.png) ↓ Read Input Image ↓ Display Original Image ↓ Convert to Grayscale ↓ Apply Histogram Equalization ↓ Haar Cascade Classifier ↓ License Plate Detection ↓ Draw Bounding Box ↓ Crop and Save License Plate ↓ Display Final Output
