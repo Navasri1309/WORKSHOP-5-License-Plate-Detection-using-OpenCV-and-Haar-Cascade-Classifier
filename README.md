@@ -4,7 +4,7 @@
 ## REG NO : 212225230196
 
 ## Aim :
-To detect license plates in a car image using OpenCV and the Haar Cascade Classifier.
+To detect license plates in a car image using OpenCV and the Haar Cascade Classifier. 
 
 ## Requirements :
 * Anaconda
